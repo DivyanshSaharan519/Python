@@ -97,3 +97,16 @@
 #                 result.write(name + " Fail\n")
 
 # # Q15
+# with open("diary.txt", "r", encoding="utf-8") as file:
+#     sentence = file.read()
+
+# if repr(sentence[-1]) == repr("\n"):
+#     hasNextLine = True
+# else:
+#     hasNextLine = False
+
+# with open("./diary.txt", "a", encoding="utf-8") as file:
+#     if hasNextLine:
+#         file.write("Day 2: Learned file handling")
+#     else:
+#         file.writelines(["\nDay 2: Learned file handling"])
